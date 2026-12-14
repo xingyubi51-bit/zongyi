@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""检查德国战役 23 章正文里的编号式写法。用法: python 工具/check_numbering.py"""
+"""统计德国战役 23 章正文里的编号式写法，供人工判断；只做对比，不要求清零。用法: python 工具/check_numbering.py"""
 import re
 from pathlib import Path
 
